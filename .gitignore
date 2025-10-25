@@ -1,0 +1,21 @@
+﻿# Node / frontend
+node_modules/
+dist/
+.vite/
+.env
+npm-debug.log
+package-lock.json
+
+# IDEs
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Tauri / Rust build artifacts
+src-tauri/target/
+
