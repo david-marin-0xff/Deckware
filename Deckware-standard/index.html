@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Deckware: Entropy Protocol</title>
+  </head>
+  <body>
+    <div id="creator" style="text-align:center; font-weight:bold; margin:10px;">
+      Created by david-marin-0xff
+    </div>
+
+    <div class="container">
+      <h1>🔮 Deckware: Entropy Protocol 🔮</h1>
+      <p>Welcome, seeker. Destiny runs on Math.random() — choose your path.</p>
+
+      <div class="controls">
+        <label for="fontSize">Font Size:</label>
+        <select id="fontSize">
+          <option value="16px">Small</option>
+          <option value="20px" selected>Medium</option>
+          <option value="24px">Large</option>
+          <option value="28px">Extra Large</option>
+        </select>
+
+        <label for="fontStyle">Font Style:</label>
+        <select id="fontStyle">
+          <option value="'Cardo', serif">Cardo (Classic)</option>
+          <option value="'Cinzel Decorative', cursive">Cinzel (Royal)</option>
+          <option value="'Times New Roman', serif">Times New Roman</option>
+          <option value="'Courier New', monospace">Courier</option>
+        </select>
+      </div>
+
+      <div class="button-grid">
+        <button class="tarot-btn">1</button>
+        <button class="tarot-btn">2</button>
+        <button class="tarot-btn">3</button>
+        <button class="tarot-btn">4</button>
+        <button class="tarot-btn">5</button>
+        <button class="tarot-btn">6</button>
+        <button class="tarot-btn">7</button>
+        <button class="tarot-btn">8</button>
+        <button class="tarot-btn">9</button>
+      </div>
+
+      <div id="reading"></div>
+    </div>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
