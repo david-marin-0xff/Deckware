@@ -4,6 +4,9 @@
 It’s built using **Tauri**, **Rust**, and a **web-based frontend (HTML, CSS, JavaScript)** — blending art, randomness, and logic into an offline desktop app.  
 Each reading is guided by pure entropy — powered by `Math.random()`.
 
+<img width="1318" height="961" alt="image" src="https://github.com/user-attachments/assets/b4a086ea-d1e9-48a6-aa7e-5bdff5e10f5c" />
+
+
 ---
 
 ## ✨ Features
